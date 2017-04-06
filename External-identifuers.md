@@ -1,0 +1,1 @@
+Odoo 8 `base.group_sale_salesman` renamed to `don't know`
