@@ -1,0 +1,1 @@
+Since odoo 9 `project_timesheet` is renamed in odoo 10 to `sale_timesheets`
