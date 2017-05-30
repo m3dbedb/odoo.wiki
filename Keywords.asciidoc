@@ -1,4 +1,4 @@
-Since odoo 9 openerp keyword is replaced with odoo:
+Since odoo 9 `openerp` keyword is replaced with `odoo`:
 
 was
 
