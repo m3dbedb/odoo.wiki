@@ -11,3 +11,8 @@ now
 `from odoo import api, fields, models, _`
 
 `from odoo.exceptions import ValidationError`
+
+Inherited classes:
+
+`osv.osv` and `osv.Model` - was used in the former API. It is deprecated. it still works but should be avoided.
+Now we should use only `models.Model`
