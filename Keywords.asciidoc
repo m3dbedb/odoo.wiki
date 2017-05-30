@@ -16,3 +16,5 @@ Inherited classes:
 
 `osv.osv` and `osv.Model` - was used in the former API. It is deprecated. it still works but should be avoided.
 Now we should use only `models.Model`
+
+Same for `osv.TransientModel` ---> `orm.TransientModel` ---> `models.TransientModel`
