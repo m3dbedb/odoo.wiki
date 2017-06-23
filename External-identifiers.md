@@ -1,1 +1,0 @@
-Odoo 8 `base.group_sale_salesman` renamed to `sales_team.group_sale_salesman`
