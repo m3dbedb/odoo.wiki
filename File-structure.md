@@ -1,1 +1,0 @@
-Module manifest file renamed from `__openerp__.py` to `__manifest__.py`
