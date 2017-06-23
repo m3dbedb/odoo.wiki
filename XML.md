@@ -6,7 +6,7 @@ are replaced with
 
 **Примеры**:
 
-_Наследование тега kanban, добавление атрибута_:
+_Наследование тега `<kanban>`, добавление атрибута_:
 
      <xpath expr="//kanban[contains(<ls user="class" />, 'oe_background_grey o_kanban_dashboard o_project_kanban')]" position="attributes">
          <attribute name="default_group_by">stage_id</attribute>
