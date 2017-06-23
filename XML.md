@@ -19,3 +19,9 @@ _Добавление заголовка_:
             <field name="stage_id" widget="statusbar" clickable="True" options="{'fold_field': 'fold'}"/>
         </header>
      </xpath>
+
+### Сортировка
+Атрибут `group_by_full` в Odoo 10 заменён атрибутом `group_expand`
+Тут будет пример использования (пока не нашёл):
+
+    <kanban class="oe_background_grey o_kanban_dashboard o_project_kanban" > ...
