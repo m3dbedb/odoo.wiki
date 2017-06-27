@@ -1,8 +1,18 @@
-Since odoo 8 tags `<openerp>`
+Пример файла XML
+
+    <odoo>
+        <record model="{имя модели}" id="{идентификатор записи}">
+            <field name="{имя поля}">{значение}</field>
+        </record>
+    </odoo>
+
+Since odoo 8 tags `<openerp>` | теги заменены
 `<data>`
 
 are replaced with
 `<odoo>`
+
+Каждый тег `<record>` создаёт или меняет запись в БД
 
 **Примеры**:
 
