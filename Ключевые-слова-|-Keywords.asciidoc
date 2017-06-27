@@ -1,16 +1,22 @@
-Since odoo 9 `openerp` keyword is replaced with `odoo`:
+**Внешний идентификатор** - символьное название модуля, позволяющее обращаться к нему другим модулям, и не знать внутренний идентификатор модуля в БД
+Внешние идентификаторы хранятся в модели `ir.model.data`
+Формат записи внешних идентификаторов `модуль.идендификатор`, например `account.invoice_graph`
+При обращении к данным текущего модуля название модуля можно опустить.
+Так же упоминаются под названием `xml id` и `xml_id`
 
-was
+Since odoo 9 `openerp` keyword is replaced with `odoo`: | Изменены ключевые слова
+
+was | было
 
     from openerp import api, fields, models, _
     from openerp.exceptions import ValidationError
 
-now
+now | стало
 
     from odoo import api, fields, models, _
     from odoo.exceptions import ValidationError
 
-Inherited classes:
+Inherited classes: | Наследование классов
 
 `osv.osv` and `osv.Model` - was used in the former API. It is deprecated. it still works but should be avoided.
 Now we should use only `models.Model`
