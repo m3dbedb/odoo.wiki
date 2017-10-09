@@ -6,7 +6,7 @@
         </record>
     </odoo>
 
-Since odoo 8 tags `<openerp>` | теги заменены
+Since odoo 8 tags `<openerp>` 
 `<data>`
 
 are replaced with
@@ -29,6 +29,23 @@ _Добавление заголовка_:
             <field name="stage_id" widget="statusbar" clickable="True" options="{'fold_field': 'fold'}"/>
         </header>
      </xpath>
+
+Добавление тега
+    <div class="oe_chatter">
+        <field name="message_follower_ids" widget="mail_followers" help="Follow this project to automatically track the events associated to tasks and issues of this project." groups="base.group_user"/>
+    </div>
+
+    <record id="project_form" model="ir.ui.view">
+        <field name="name">project_stage.form.inherit2</field>
+        <field name="model">project.project</field>
+        <field name="inherit_id" ref="project.edit_project"/>
+        <field name="arch" type="xml">
+          <field name="message_follower_ids" position="after">
+            <field name="message_ids" widget="mail_thread"/>
+          </field>
+        </field>
+    </record>
+
 
 ### Сортировка
 Атрибут `group_by_full` в Odoo 10 заменён атрибутом `group_expand`
