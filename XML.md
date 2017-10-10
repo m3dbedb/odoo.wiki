@@ -46,6 +46,17 @@ _Добавление заголовка_:
         </field>
     </record>
 
+Добавление листа `page` (вкладки) в книгу `notebook`
+
+    <xpath expr="/form/sheet[1]/notebook[1]/page[1]" position="before">
+      <page name="description_page" string="Description">
+        <field name="description" type="html"/>
+        <div class="oe_clear"/>
+      </page>
+    </xpath>
+
+
+
 
 ### Сортировка
 Атрибут `group_by_full` в Odoo 10 заменён атрибутом `group_expand`
