@@ -61,6 +61,10 @@ _Добавление заголовка_:
 ### Сортировка
 Атрибут `group_by_full` в Odoo 10 заменён атрибутом `group_expand`
 
+Переопределение названия поля, которое по умолчанию берётся из БД
+
+    <label for="alias_name" string="Choose a Project Email" attrs="{'invisible': [('alias_domain', '=', False)]}"/>
+
 Тут будет пример использования (пока не нашёл):
 
     <kanban class="oe_background_grey o_kanban_dashboard o_project_kanban" > ...
