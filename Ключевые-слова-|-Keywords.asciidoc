@@ -22,3 +22,25 @@ Inherited classes: | Наследование классов
 Now we should use only `models.Model`
 
 Same for `osv.TransientModel` ---> `orm.TransientModel` ---> `models.TransientModel`
+
+oldname: Предыдущее название поля, чтобы odoo могла переименовать его автоматически при миграции
+
+Пример:
+    _inherit = 'res.partner'
+    _columns = {
+        'barcode' : fields.char('Barcode', help="BarCode", oldname='ean13'),
+    }
+
+	
+oldname: the previous name of this field, so that ORM can rename it automatically at migration
+
+Try to use "oldname". I saw this in the core modules. Never used personally.
+
+ _inherit = 'res.partner'
+ _columns = {
+        'barcode' : fields.char('Barcode', help="BarCode", oldname='ean13'),
+  }
+
+Также фиктивные поля (dummy) используются, чтобы помочь с обратной совместимостью.
+
+    'pricelist_id': fields.dummy(string='Pricelist', relation='product.pricelist', type='many2one'),
