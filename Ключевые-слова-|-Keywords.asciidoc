@@ -32,9 +32,7 @@ oldname: Предыдущее название поля, чтобы odoo мог�
     }
 
 	
-oldname: the previous name of this field, so that ORM can rename it automatically at migration
-
-Try to use "oldname". I saw this in the core modules. Never used personally.
+oldname: предыдущее имя поля, чтобы Odoo могла переименовать его автоматически при миграции
 
  _inherit = 'res.partner'
  _columns = {
