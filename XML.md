@@ -63,6 +63,12 @@ _Добавление заголовка_:
 10й Оды это также позволяет обернуть элемент другой разметкой, используя $0 в содержимом, чтобы представить заменяемый элемент.
 * _attributes_ изменяют XML-атрибуты найденного элемента. Это делается с помощью указания новых значений атрибутов. `<attribute name="имя-аттрибута">`
 
+Пример:
+
+    <field name="active" position="attributes">
+      <attribute name="invisible">1</attribute>
+    </field>
+
 Добавление листа `page` (вкладки) в книгу `notebook`
 
     <xpath expr="/form/sheet[1]/notebook[1]/page[1]" position="before">
