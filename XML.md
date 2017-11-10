@@ -35,6 +35,8 @@ _Добавление заголовка_:
         <field name="message_follower_ids" widget="mail_followers" help="Follow this project to automatically track the events associated to tasks and issues of this project." groups="base.group_user"/>
     </div>
 
+Упрощенная запись (можно искать теги `<sheet> , <group> , <div>` и другие)
+
     <record id="project_form" model="ir.ui.view">
         <field name="name">project_stage.form.inherit2</field>
         <field name="model">project.project</field>
@@ -45,6 +47,21 @@ _Добавление заголовка_:
           </field>
         </field>
     </record>
+
+В общем случае для поиска `<field name="done">` в теге `<field name="arch" type="xml"> ... </field>` пишем `//field[@name]='is_done'`:
+
+    <xpath expr="//field[@name]='done'" position="before">
+      <field name="date" />
+    </xpath>
+
+Возможные места вставки:
+
+* _after_ добавляет содержимое в родительский элемент, после найденного узла.
+* _before_ добавляет содержимое перед найденным узлом.
+* _inside_ (значение по умолчанию) добавляет содержимое внутрь найденного узла.
+* _replace_ заменяет найденный узел. При использовании с пустым содержимым элемент удаляется. Начиная с 
+10й Оды это также позволяет обернуть элемент другой разметкой, используя $0 в содержимом, чтобы представить заменяемый элемент.
+* _attributes_ изменяют XML-атрибуты найденного элемента. Это делается с помощью указания новых значений атрибутов. `<attribute name="имя-аттрибута">`
 
 Добавление листа `page` (вкладки) в книгу `notebook`
 
